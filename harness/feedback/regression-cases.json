@@ -1,0 +1,18 @@
+[
+  {
+    "id": "empty",
+    "expected": "unconfigured"
+  },
+  {
+    "id": "missing",
+    "expected": "error"
+  },
+  {
+    "id": "nonzero",
+    "expected": "failed"
+  },
+  {
+    "id": "success",
+    "expected": "passed"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "project": "python",
+  "checks": [
+    {
+      "id": "test",
+      "command": "python",
+      "args": [
+        "-m",
+        "pytest"
+      ],
+      "timeoutSeconds": 300,
+      "required": true
+    }
+  ],
+  "guardrails": {
+    "protectedPaths": [
+      ".env",
+      ".env.production"
+    ]
+  },
+  "retry": {
+    "maxAttempts": 1
+  }
+}

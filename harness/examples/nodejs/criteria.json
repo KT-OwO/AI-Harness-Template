@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "project": "nodejs",
+  "checks": [
+    {
+      "id": "test",
+      "command": "npm",
+      "args": [
+        "test"
+      ],
+      "timeoutSeconds": 300,
+      "required": true
+    }
+  ],
+  "guardrails": {
+    "protectedPaths": [
+      ".env",
+      ".env.production"
+    ]
+  },
+  "retry": {
+    "maxAttempts": 1
+  }
+}

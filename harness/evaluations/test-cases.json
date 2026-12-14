@@ -1,0 +1,34 @@
+[
+  {
+    "prompt": "このリポジトリに初期導入して",
+    "expectedSkill": "project-setup"
+  },
+  {
+    "prompt": "検索の絞り込みを追加して",
+    "expectedSkill": "implementation"
+  },
+  {
+    "prompt": "共通関数の利用箇所を調べて",
+    "expectedSkill": "impact-analysis"
+  },
+  {
+    "prompt": "境界値テストを追加して",
+    "expectedSkill": "testing"
+  },
+  {
+    "prompt": "差分をレビューして",
+    "expectedSkill": "code-review"
+  },
+  {
+    "prompt": "障害の原因を特定して",
+    "expectedSkill": "debugging"
+  },
+  {
+    "prompt": "品質判定の誤合格を改善して",
+    "expectedSkill": "harness-improvement"
+  },
+  {
+    "prompt": "この用語の意味を説明して",
+    "expectedSkill": null
+  }
+]

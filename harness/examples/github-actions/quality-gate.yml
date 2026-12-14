@@ -1,0 +1,22 @@
+name: Harness
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node harness/scripts/validate.mjs
+      - run: node --test harness/tests/harness.test.mjs
+      # 移植先の言語環境と依存関係の準備をここに追加
+      - run: node harness/scripts/quality-gate.mjs
+        env:
+          HARNESS_BASE: ${{ github.event.pull_request.base.sha }}
